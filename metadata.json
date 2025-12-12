@@ -1,0 +1,7 @@
+{
+  "name": "Excello Stock Manager",
+  "description": "A smart inventory and barcode management app for eCommerce brands. Automatically generate SKUs, manage stock flow, and support barcode generation and scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
